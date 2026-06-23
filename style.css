@@ -1,0 +1,76 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f4f8; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Rounded card layout with Teal 300 Background */
+.countdown-container {
+    background-color: #4dd0e1; /* Teal 300 */
+    color: #1a4d54; /* Slightly dark cyan for ideal contrast text */
+    padding: 60px 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 650px;
+    text-align: center;
+}
+
+.countdown-title {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+    opacity: 0.85;
+}
+
+/* Simple Flexbox layout to align numbers next to each other */
+.timer-display {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.time-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 80px;
+}
+
+.number {
+    font-size: 48px;
+    font-weight: 500;
+    line-height: 1;
+    margin-bottom: 8px;
+}
+
+.label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    opacity: 0.75;
+}
+
+/* Responsive adjustment for mobile screens */
+@media (max-width: 500px) {
+    .timer-display {
+        gap: 15px;
+    }
+    .number {
+        font-size: 36px;
+    }
+    .label {
+        font-size: 9px;
+    }
+}
