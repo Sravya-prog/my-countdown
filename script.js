@@ -1,5 +1,5 @@
 // Set your target countdown date here (Format: YYYY-MM-DDTHH:MM:SS)
-const targetDateString = "2026-12-19T00:00:00"; 
+const targetDateString = "2027-03-19T00:00:00"; 
 const targetDate = new Date(targetDateString).getTime();
 
 function updateCountdown() {
